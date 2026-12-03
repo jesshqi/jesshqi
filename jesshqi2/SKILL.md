@@ -1,6 +1,6 @@
 ---
 name: jesshqi2
-description: Master Skills 2 — the complete jesshqi skill collection, 2nd edition — every skill and tool an AI agent needs to work safely on BNB Chain, testnets, airdrops, and coding bounties, including the airdrop-agent skill. Use when the user asks for jesshqi's skills, wants to learn how this agent works, or needs any of the skills below. Start here, then follow the link to the specific skill or tool.
+description: Master Skills 2 — the complete jesshqi skill collection, 2nd edition — every skill and tool an AI agent needs to work safely on BNB Chain, testnets, airdrops, and coding bounties, including the airdrop-agent skill and four video editing concepts. Use when the user asks for jesshqi's skills, wants to learn how this agent works, or needs any of the skills below. Start here, then follow the link to the specific skill or tool.
 user-invocable: true
 ---
 
@@ -111,6 +111,21 @@ Hard rules: burner wallets only — the main wallet key never enters its vault; 
 | [agentic-runtime-optimization](https://github.com/jesshqi/agentic-runtime-optimization) | Guide + resource-check script for running an agent fast in a small container. |
 | [cpu-feature-picker](https://github.com/jesshqi/cpu-feature-picker) | Detect CPU features (AVX-512/AVX2/AVX/SSE4.2/scalar) and pick the right binary. |
 | [fast-agent-playbook](https://github.com/jesshqi/fast-agent-playbook) | 12 patterns for a fast, responsive agent. |
+
+## 11. Video editing skills
+
+Repo: [konsep-editing-video](https://github.com/jesshqi/konsep-editing-video)
+
+Four video editing concepts for vertical Shorts (1080x1920), as used on the "Satu Menit Tau" channel — each folder is an installable skill with its own SKILL.md, scripts, and examples.
+
+| Skill | What it does |
+|---|---|
+| [konsep-1-panel-robot-presenter](https://github.com/jesshqi/konsep-editing-video/tree/main/konsep-1-panel-robot-presenter) | Panel Robot Presenter (default): panel + chip + FLUX scene backgrounds + robot presenter + karaoke-synced subtitles + motion animation matched to the topic. |
+| [konsep-2-presentasi-ai-agent](https://github.com/jesshqi/konsep-editing-video/tree/main/konsep-2-presentasi-ai-agent) | Presentasi AI Agent: procedural anime robot + presentation-graphics panel per scene, 62 seconds. |
+| [konsep-3-whiteboard-lemo-opuscar](https://github.com/jesshqi/konsep-editing-video/tree/main/konsep-3-whiteboard-lemo-opuscar) | Whiteboard film via lemo-opuscar (code-only styles, upstream library by lemomo-ai). |
+| [konsep-4-full-animasi-background](https://github.com/jesshqi/konsep-editing-video/tree/main/konsep-4-full-animasi-background) | Full Animasi Background: animated background different in every scene, karaoke subtitles, robot bobbing — motion never stops. |
+
+Rules: preview frames first, render only after approval; every video ends with "Follow dulu untuk cerita menarik berikutnya."; backgrounds must match each scene's theme — never the same motif recolored.
 
 ## The core rules (apply to everything above)
 
